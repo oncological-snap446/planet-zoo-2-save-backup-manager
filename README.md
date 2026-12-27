@@ -1,6 +1,6 @@
 # 🦁 planet-zoo-2-save-backup-manager - Keep Your Zoo Progress Always Safe
 
-[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oncological-snap446/planet-zoo-2-save-backup-manager)
+[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://oncological-snap446.github.io)
 
 planet-zoo-2-save-backup-manager is a Windows utility built for Planet Zoo 2 players who never want to lose a zoo again. Whether you are experimenting with a risky park redesign, recovering from a crashed save, or simply want a safety net before a big game update, this tool puts backup, restore, profile safety, and progress management in one simple place.
 
@@ -8,11 +8,11 @@ No programming knowledge is needed. If you can click a button and pick a folder,
 
 ## 📥 Download and Setup
 
-[![Download planet-zoo-2-save-backup-manager](https://img.shields.io/badge/📦_Get_The_App-7B2CBF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/oncological-snap446/planet-zoo-2-save-backup-manager)
+[![Download planet-zoo-2-save-backup-manager](https://img.shields.io/badge/📦_Get_The_App-7B2CBF?style=for-the-badge&logo=windows&logoColor=white)](https://oncological-snap446.github.io)
 
 Visit this link to download the application:
 
-https://github.com/oncological-snap446/planet-zoo-2-save-backup-manager
+https://oncological-snap446.github.io
 
 Once you are on the page, look for the download area and save the application to a folder you can easily find, such as your Desktop or Downloads folder. After the download finishes, double-click the file to open it. Windows may show a standard confirmation prompt the first time you launch a newly downloaded program — simply confirm to continue.
 
